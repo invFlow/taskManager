@@ -1,6 +1,6 @@
 # Decisões
 
-Registro curto das decisões tomadas durante a construção. O plano completo está fora do repositório (plano-invflow.md, v1.1 de 25/11/2026).
+Registro curto das decisões tomadas durante a construção. O plano completo está em `docs/plano-invflow.md` (v1.1 de 25/11/2026).
 
 ## Etapa 1, 25/11/2026
 
